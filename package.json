@@ -1,0 +1,16 @@
+{
+    "name": "excel-parser",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.mjs",
+    "scripts": {
+        "start": "node index"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "simple-excel-to-json": "^2.3.0"
+    }
+}
